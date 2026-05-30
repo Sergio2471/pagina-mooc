@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Evidencias de aprendizaje del curso MOOC Finanzas para No Expertos realizado en Coursera.">
+  <title>Evidencias de Aprendizaje - Finanzas para No Expertos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="nav">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-icon" aria-hidden="true">F</span>
+        <span>MOOC Finanzas</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#estudiante">Estudiante</a>
+        <a href="#curso">Curso</a>
+        <a href="#evidencias">Evidencias</a>
+        <a href="#aprendizajes">Aprendizajes</a>
+      </div>
+    </nav>
+
+    <section class="hero reveal">
+      <div class="hero-content">
+        <p class="eyebrow">Coursera &middot; Evidencias MOOC</p>
+        <h1>Evidencias de Aprendizaje - Finanzas para No Expertos</h1>
+        <p class="hero-text">
+          Recorrido visual y secuencial por las actividades, capturas, reflexiones y aprendizajes desarrollados durante el curso.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#evidencias">Ver evidencias</a>
+          <a class="btn btn-secondary" href="#aprendizajes">Ver aprendizajes</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="Resumen del curso">
+        <div class="metric">
+          <span>Plataforma</span>
+          <strong>Coursera</strong>
+        </div>
+        <div class="metric">
+          <span>Area</span>
+          <strong>Finanzas</strong>
+        </div>
+        <div class="metric">
+          <span>Modalidad</span>
+          <strong>Virtual</strong>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section student-section reveal" id="estudiante">
+      <div class="section-heading">
+        <p class="eyebrow">Presentacion</p>
+        <h2>Datos del estudiante</h2>
+      </div>
+      <div class="student-grid">
+        <article class="profile-card">
+          <div class="avatar" aria-hidden="true">SG</div>
+          <div>
+            <h3>Sergio Luis Guzman Barragan</h3>
+            <p>Estudiante responsable de la recopilacion, organizacion y presentacion de las evidencias del curso.</p>
+          </div>
+        </article>
+        <article class="info-card">
+          <span class="card-icon" aria-hidden="true">$</span>
+          <h3>Programa academico</h3>
+          <p>Ingenieria de Sistemas.</p>
+        </article>
+        <article class="info-card">
+          <span class="card-icon" aria-hidden="true">U</span>
+          <h3>Institucion</h3>
+          <p>Corporacion Universitaria del Caribe CECAR.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section course-section reveal" id="curso">
+      <div class="section-heading">
+        <p class="eyebrow">Informacion general</p>
+        <h2>Curso realizado</h2>
+      </div>
+      <div class="course-layout">
+        <article class="course-summary">
+          <span class="card-icon" aria-hidden="true">%</span>
+          <h3>Finanzas para no expertos</h3>
+          <p><strong>Plataforma:</strong> Coursera</p>
+          <p>
+            <strong>Objetivo:</strong> comprender conceptos financieros basicos para administrar mejor el dinero,
+            planear presupuestos, evaluar alternativas de ahorro e inversion y tomar decisiones economicas informadas.
+          </p>
+        </article>
+        <article class="competencies">
+          <h3>Competencias adquiridas</h3>
+          <ul>
+            <li>Interpretacion de conceptos financieros fundamentales.</li>
+            <li>Planeacion del presupuesto personal y familiar.</li>
+            <li>Analisis de ahorro, inversion y costo de oportunidad.</li>
+            <li>Toma de decisiones financieras con criterio y responsabilidad.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section evidence-section" id="evidencias">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Recorrido secuencial</p>
+        <h2>Linea de tiempo de evidencias</h2>
+        <p>
+          Las capturas agregadas en la carpeta <strong>assets</strong> se presentan en orden, desde el inicio del curso
+          hasta las actividades finales.
+        </p>
+      </div>
+
+      <div class="carousel-shell reveal" aria-label="Carrusel de evidencias">
+        <div class="carousel-top">
+          <button class="carousel-btn" type="button" id="prevEvidence" aria-label="Ver evidencia anterior">&lsaquo;</button>
+          <p class="carousel-counter" id="carouselCounter">Evidencia 1 de 24</p>
+          <button class="carousel-btn" type="button" id="nextEvidence" aria-label="Ver evidencia siguiente">&rsaquo;</button>
+        </div>
+        <div class="timeline carousel-track" id="timeline" tabindex="0" aria-live="polite">
+          <!-- Las evidencias se generan desde script.js.
+               Para cambiar una imagen, reemplaza el archivo correspondiente en assets o edita el arreglo evidenceData. -->
+        </div>
+        <div class="carousel-dots" id="carouselDots" aria-label="Navegacion de evidencias"></div>
+      </div>
+    </section>
+
+    <section class="section gallery-section reveal" aria-labelledby="galeria-title">
+      <div class="section-heading">
+        <p class="eyebrow">Galeria</p>
+        <h2 id="galeria-title">Todas las evidencias</h2>
+      </div>
+      <div class="gallery-grid" id="gallery">
+        <!-- La galeria se genera desde script.js con las capturas de assets. -->
+      </div>
+    </section>
+
+    <section class="section learning-section reveal" id="aprendizajes">
+      <div class="section-heading">
+        <p class="eyebrow">Sintesis</p>
+        <h2>Lo que aprendi</h2>
+      </div>
+      <div class="learning-grid">
+        <article>
+          <span class="card-icon" aria-hidden="true">$</span>
+          <h3>Finanzas personales</h3>
+          <p>Reconoci la importancia de organizar ingresos, gastos, obligaciones y metas para mejorar mi bienestar financiero.</p>
+        </article>
+        <article>
+          <span class="card-icon" aria-hidden="true">#</span>
+          <h3>Manejo del dinero</h3>
+          <p>Aprendi a evaluar habitos de consumo y a diferenciar necesidades, deseos y compromisos economicos.</p>
+        </article>
+        <article>
+          <span class="card-icon" aria-hidden="true">%</span>
+          <h3>Presupuesto</h3>
+          <p>Comprendi como crear un presupuesto claro para controlar gastos, proyectar pagos y tomar decisiones con datos.</p>
+        </article>
+        <article>
+          <span class="card-icon" aria-hidden="true">+</span>
+          <h3>Ahorro e inversion</h3>
+          <p>Identifique la relacion entre riesgo, rentabilidad, plazo y objetivos personales al momento de ahorrar o invertir.</p>
+        </article>
+        <article>
+          <span class="card-icon" aria-hidden="true">&#10003;</span>
+          <h3>Decisiones financieras</h3>
+          <p>Fortaleci mi criterio para comparar alternativas, analizar consecuencias y actuar con responsabilidad economica.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Sergio Luis Guzman Barragan &middot; Ingenieria de Sistemas &middot; CECAR</p>
+    <p>Fecha de realizacion: 2026</p>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de evidencia" hidden>
+    <button class="lightbox-close" type="button" aria-label="Cerrar imagen">&times;</button>
+    <img src="" alt="">
+    <p class="lightbox-title"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
